@@ -1,0 +1,25 @@
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/12zzghlqdi8c5.js"
+4:"/_next/static/chunks/1h4i2tor605s-.js"
+5:"/_next/static/chunks/0zzwmogupf9_c.js"
+6:"/_next/static/chunks/032d64klavi57.js"
+7:"/_next/static/chunks/1sunpm3ioli9u.js"
+8:"/_next/static/chunks/2bun-7pc524lf.js"
+9:"/_next/static/chunks/1u0uhhbcaaxl1.js"
+a:I[27324,["$3","$4","$5","$6","$7","$8","$9"],"LifeViews"]
+b:I[97367,["$3","$4","$5"],"OutletBoundary"]
+c:"$Sreact.suspense"
+10:"ViewportBoundary"
+11:I[97367,["$3","$4","$5"],"$10"]
+12:"MetadataBoundary"
+13:I[97367,["$3","$4","$5"],"$12"]
+14:I[27201,["$3","$4","$5"],"IconMark"]
+f:X
+1:[["children",{"s":"__PAGE__","h":128,"d":{"r":["$","$2","c",{"children":[["$","$La",null,{}],[["$","script","script-0",{"src":"/_next/static/chunks/032d64klavi57.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/1sunpm3ioli9u.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/2bun-7pc524lf.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/1u0uhhbcaaxl1.js","async":true}]],["$","$Lb",null,{"children":["$","$c",null,{"name":"Next.MetadataOutlet","children":"$@d"}]}]]}],"p":"$@e","v":null,"s":"$f"}}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L11",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#F5F3EE","media":"(prefers-color-scheme: light)"}],["$","meta","3",{"name":"theme-color","content":"#171614","media":"(prefers-color-scheme: dark)"}]]}],["$","$L13",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$c",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Lifelines"}],["$","meta","1",{"name":"description","content":"A visual map of your life — people, places and phases on one timeline."}],["$","link","2",{"rel":"icon","href":"/favicon.ico?favicon.117ezoe8m31dk.ico","sizes":"48x48","type":"image/x-icon"}],["$","$L14","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@15","v":null,"s":"$f"}},"u":"$@16","b":"JO_EYRD-vdXb_H5pzzV93"}
+d:null
+16:true
+f:300
+f:C
+15:"$undefined"
+e:"$undefined"
